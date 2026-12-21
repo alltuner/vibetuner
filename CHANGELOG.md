@@ -1,5 +1,13 @@
 # Changelog
 
+## [14.1.2](https://github.com/alltuner/vibetuner/compare/v14.1.1...v14.1.2) (2026-12-21)
+
+
+### CI/CD Changes
+
+* build the docs with just site and deploy with Wrangler ([#2268](https://github.com/alltuner/vibetuner/issues/2268)) ([@davidpoblador](https://github.com/davidpoblador)) ([a671034](https://github.com/alltuner/vibetuner/commit/a671034dff270c89ae1a5c8ef2ad3e52b7954320))
+* deploy the site with cf instead of wrangler ([#2274](https://github.com/alltuner/vibetuner/issues/2274)) ([@davidpoblador](https://github.com/davidpoblador)) ([85c0fe2](https://github.com/alltuner/vibetuner/commit/85c0fe24ad8fd0733d749e3067c031de019c46e3))
+
 ## [14.1.1](https://github.com/alltuner/vibetuner/compare/v14.1.0...v14.1.1) (2026-10-25)
 
 
