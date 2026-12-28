@@ -19,6 +19,10 @@
   <img src="https://img.shields.io/github/stars/alltuner/vibetuner?color=5B2333" alt="Stars">
 </p>
 
+> **Deprecated.** Vibetuner is no longer developed. It gets no new features, and future security fixes
+> are not guaranteed. 14.1.2 is the last planned release. Please do not start new projects with it.
+> Every published version stays available on PyPI and npm.
+
 ---
 
 ## Get Started
