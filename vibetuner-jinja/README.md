@@ -1,5 +1,9 @@
 # @alltuner/vibetuner-jinja
 
+> **Deprecated.** Vibetuner is no longer developed. It gets no new features, and future security fixes
+> are not guaranteed. 14.1.2 is the last planned release. Please do not start new projects with it.
+> Every published version stays available on PyPI and npm.
+
 The vibetuner framework's core jinja templates, packaged for npm so that
 tailwind can scan them for class names at build time.
 

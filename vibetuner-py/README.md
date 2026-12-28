@@ -1,5 +1,9 @@
 # vibetuner
 
+> **Deprecated.** Vibetuner is no longer developed. It gets no new features, and future security fixes
+> are not guaranteed. 14.1.2 is the last planned release. Please do not start new projects with it.
+> Every published version stays available on PyPI and npm.
+
 Core Python framework and blessed dependencies for Vibetuner projects
 
 This package provides the complete Python framework and curated dependency set for building modern

@@ -1,5 +1,10 @@
 # Vibetuner
 
+!!! warning "Deprecated"
+    Vibetuner is no longer developed. It gets no new features, and future security fixes are not
+    guaranteed. 14.1.2 is the last planned release. Please do not start new projects with it. Every
+    published version stays available on PyPI and npm.
+
 ## Production-ready FastAPI Web Application Scaffolding in Seconds
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
