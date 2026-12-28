@@ -1,5 +1,23 @@
 # Changelog
 
+## [14.1.2](https://github.com/alltuner/vibetuner/compare/v14.1.1...v14.1.2) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** require semver 3.1.3 and lock dnspython 2.9.2 and opentelemetry-api 1.45.2 for open security advisories ([#2276](https://github.com/alltuner/vibetuner/issues/2276)) ([@davidpoblador](https://github.com/davidpoblador)) ([c9297b6](https://github.com/alltuner/vibetuner/commit/c9297b6559e21911ca02e769cb0db025c9353bf5))
+
+
+### Documentation Updates
+
+* mark vibetuner as deprecated, with 14.1.2 as the last planned release ([#2277](https://github.com/alltuner/vibetuner/issues/2277)) ([@davidpoblador](https://github.com/davidpoblador)) ([fa0e3bb](https://github.com/alltuner/vibetuner/commit/fa0e3bbb76c3134d88956f7bf12547ca72a9f013))
+
+
+### CI/CD Changes
+
+* build the docs with just site and deploy with Wrangler ([#2268](https://github.com/alltuner/vibetuner/issues/2268)) ([@davidpoblador](https://github.com/davidpoblador)) ([a671034](https://github.com/alltuner/vibetuner/commit/a671034dff270c89ae1a5c8ef2ad3e52b7954320))
+* deploy the site with cf instead of wrangler ([#2274](https://github.com/alltuner/vibetuner/issues/2274)) ([@davidpoblador](https://github.com/davidpoblador)) ([85c0fe2](https://github.com/alltuner/vibetuner/commit/85c0fe24ad8fd0733d749e3067c031de019c46e3))
+
 ## [14.1.1](https://github.com/alltuner/vibetuner/compare/v14.1.0...v14.1.1) (2026-10-25)
 
 
