@@ -1,5 +1,17 @@
 # Changelog
 
+## [14.1.3](https://github.com/alltuner/vibetuner/compare/v14.1.2...v14.1.3) (2026-12-29)
+
+
+### Miscellaneous Chores
+
+* let Renovate open only security updates ([#2278](https://github.com/alltuner/vibetuner/issues/2278)) ([@davidpoblador](https://github.com/davidpoblador)) ([d813dbe](https://github.com/alltuner/vibetuner/commit/d813dbea941238756d40a3c8da67fdefef69d135))
+
+
+### Documentation Updates
+
+* mark vibetuner as archived, with 14.1.2 as the last version ([#2281](https://github.com/alltuner/vibetuner/issues/2281)) ([@davidpoblador](https://github.com/davidpoblador)) ([88fdbac](https://github.com/alltuner/vibetuner/commit/88fdbace229aa876ba727ef1a02965575fbfd630))
+
 ## [14.1.2](https://github.com/alltuner/vibetuner/compare/v14.1.1...v14.1.2) (2026-12-28)
 
 
