@@ -1,7 +1,7 @@
 # @alltuner/vibetuner
 
-> **Deprecated.** Vibetuner is no longer developed. It gets no new features, and future security fixes
-> are not guaranteed. 14.1.2 is the last planned release. Please do not start new projects with it.
+> **Archived.** Vibetuner is archived and gets no more fixes of any kind, security fixes included.
+> 14.1.2 is the last version. Please do not start new projects with it.
 > Every published version stays available on PyPI and npm.
 
 Blessed JavaScript/frontend build dependencies for Vibetuner projects
